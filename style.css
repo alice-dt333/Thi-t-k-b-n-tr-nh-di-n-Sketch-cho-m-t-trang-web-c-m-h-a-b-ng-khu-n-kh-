@@ -1,0 +1,176 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    padding:30px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+.description{
+    background:#fff;
+    max-width:1100px;
+    margin:auto;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:40px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.description h2{
+    margin-bottom:15px;
+}
+
+.description p{
+    line-height:1.7;
+    margin:12px 0;
+}
+
+.description ul{
+    margin-left:25px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+/* MOBILE */
+
+.mobile-frame{
+    width:280px;
+    border:3px solid #444;
+    border-radius:20px;
+    overflow:hidden;
+    background:white;
+}
+
+.header{
+    background:#ddd;
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+}
+
+.mobile-frame img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+
+.text{
+    padding:15px;
+}
+
+.text h3{
+    margin-bottom:8px;
+}
+
+.footer{
+    background:#ddd;
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+}
+
+/* DESKTOP */
+
+.desktop-frame{
+    width:760px;
+    background:white;
+    border:3px solid #444;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ddd;
+    padding:15px 25px;
+}
+
+nav{
+    word-spacing:18px;
+    font-weight:bold;
+}
+
+.hero{
+    position:relative;
+}
+
+.hero img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.hero-text{
+    position:absolute;
+    left:40px;
+    bottom:40px;
+    background:rgba(255,255,255,.85);
+    padding:20px;
+    width:320px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    padding:25px;
+}
+
+.card{
+    flex:1;
+    border:1px solid #ccc;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px 15px 8px;
+}
+
+.card p{
+    padding:0 15px 20px;
+    line-height:1.5;
+}
+
+@media(max-width:900px){
+
+.desktop-frame{
+    width:100%;
+}
+
+.cards{
+    flex-direction:column;
+}
+
+.hero-text{
+    position:static;
+    width:100%;
+}
+
+nav{
+    display:none;
+}
+
+}
